@@ -4,7 +4,6 @@ Android app for the EV Charging Station Booking System. **EV owners** find charg
 
 The web portal and the ASP.NET Core API it talks to are in **[EV-Charging-Station-Booking-System](https://github.com/sachithnim/EV-Charging-Station-Booking-System)**.
 
-🌐 Project page: **[sachithwasala.me/project/ev-charging-station-booking](https://sachithwasala.me/project/ev-charging-station-booking/)**
 
 ---
 
